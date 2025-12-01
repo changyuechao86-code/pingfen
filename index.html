@@ -1,0 +1,76 @@
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0"
+  }
+}
+</script>
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>超能成片修改助手 · 专业增强版</title>
+    <script src="https://cdn.jsdelivr.net/npm/twind/dist/shim.min.js"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&display=swap');
+
+      :root {
+        --bg-dark: #0a0f1f;
+        --panel-bg: rgba(23, 33, 68, 0.7);
+        --text-light: #e0e6f0;
+        --text-muted: #8899c0;
+        --primary: #00f2ff;
+        --secondary: #ff00e5;
+        --accent: #ffae00;
+        --glow-primary: 0 0 5px var(--primary), 0 0 10px var(--primary), 0 0 15px var(--primary);
+        --glow-secondary: 0 0 5px var(--secondary), 0 0 10px var(--secondary);
+        --glow-accent: 0 0 5px var(--accent), 0 0 10px var(--accent);
+      }
+
+      body {
+        font-family: 'Exo 2', sans-serif;
+        background-color: var(--bg-dark);
+        color: var(--text-light);
+        background-image:
+          radial-gradient(var(--panel-bg) 1px, transparent 1px),
+          radial-gradient(var(--panel-bg) 1px, transparent 1px);
+        background-size: 40px 40px;
+        background-position: 0 0, 20px 20px;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+      .sci-fi-button {
+        clip-path: polygon(0% 15%, 10% 0%, 100% 0%, 100% 85%, 90% 100%, 0% 100%);
+        transition: all 0.2s ease-in-out;
+      }
+      
+      .sci-fi-button:hover {
+        transform: scale(1.05);
+        filter: brightness(1.2);
+      }
+
+      .sci-fi-panel {
+        background-color: var(--panel-bg);
+        border: 1px solid var(--primary);
+        box-shadow: inset 0 0 15px rgba(0, 242, 255, 0.2), 0 0 15px rgba(0, 242, 255, 0.1);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        clip-path: polygon(0 20px, 20px 0, calc(100% - 20px) 0, 100% 20px, 100% calc(100% - 20px), calc(100% - 20px) 100%, 20px 100%, 0 calc(100% - 20px));
+      }
+      
+      .hexagon {
+        clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
